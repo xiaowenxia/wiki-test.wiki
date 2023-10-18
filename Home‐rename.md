@@ -5,6 +5,8 @@ Welcome to the wiki-test wiki!
 
 ![](./20220412033415.png)
 
+
+[[./20220412033415.png]]
 fdsa
 fdsafdsa
 
