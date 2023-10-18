@@ -6,7 +6,7 @@ Welcome to the wiki-test wiki!
 ![](./20220412033415.png)
 
 
-[[./20220412033641.png]]
+[[20220412033641.png]]
 fdsa
 fdsafdsa
 
